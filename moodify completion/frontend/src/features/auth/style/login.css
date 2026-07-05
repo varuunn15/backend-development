@@ -1,0 +1,112 @@
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #232323 0%, #121212 100%);
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 3rem 2.5rem;
+    border-radius: 1rem;
+    min-width: 360px;
+    background: rgba(30, 30, 30, 0.75);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+.form-container:hover {
+    transform: translateY(-2px);
+}
+
+.form-container h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #b0b0b0;
+    letter-spacing: 0.02em;
+}
+
+input {
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    border-color: #dd4200;
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 0 0 3px rgba(221, 66, 0, 0.2);
+}
+
+.button {
+    margin-top: 0.5rem;
+    background: linear-gradient(135deg, #ff5215 0%, #dd4200 100%);
+    border: none;
+    color: white;
+    padding: 0.8rem;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(221, 66, 0, 0.2);
+    transition: all 0.2s ease;
+}
+
+.button:hover {
+    background: linear-gradient(135deg, #ff6c37 0%, #eb4700 100%);
+    box-shadow: 0 6px 20px rgba(221, 66, 0, 0.35);
+    transform: translateY(-1px);
+}
+
+.button:active {
+    transform: translateY(1px);
+}
+
+.form-container p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #888888;
+}
+
+.form-container p a {
+    color: #ff5215;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.form-container p a:hover {
+    color: #ff7c4d;
+    text-decoration: underline;
+}
